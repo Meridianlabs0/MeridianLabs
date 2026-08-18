@@ -1,0 +1,108 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Meridian Laboratories - Employee Intranet</title>
+<link rel="stylesheet" type="text/css" href="style.css" />
+</head><body>
+<div id="login">
+  <div class="loginbox">
+    <div class="bluebar">MERIDIAN LABORATORIES</div>
+    <div class="loginbody">
+      <h1>Employee Intranet</h1><p class="gray">Secure Internal Access</p>
+      <form id="loginForm">
+        <table><tr><td>Employee Email:</td><td><input id="email" type="text" /></td></tr>
+        <tr><td>Password:</td><td><input id="password" type="password" /></td></tr></table>
+        <p><input id="remember" type="checkbox" /> Remember this computer</p>
+        <input class="button" type="submit" value="Log In" />
+        <div id="loginError"></div>
+      </form>
+      <hr /><small>Meridian Laboratories Information Services<br />© 2010 Meridian Laboratories. Internal Use Only.</small>
+    </div>
+  </div>
+</div>
+
+<div id="site" class="hidden">
+<div class="top">
+  <div class="logo">MERIDIAN <span>LABORATORIES</span></div>
+  <div class="topright">Welcome, <b>Meridian</b> | <a href="#" id="signout">Sign Out</a><br /><span>Tuesday, August 18, 2026</span></div>
+</div>
+<div class="bar">Employee Intranet &gt; <span id="crumb">Home</span></div>
+<table class="layout"><tr>
+<td class="nav">
+  <div class="navtitle">EMPLOYEE MENU</div>
+  <a data-page="home">Home</a><a data-page="mail">Internal Mail <b>(3)</b></a><a data-page="calendar">Calendar</a><a data-page="directory">Employee Directory</a>
+  <div class="navtitle">RESEARCH</div>
+  <a data-page="projects">Research Programs</a><a data-page="subject">Restricted Files</a><a data-page="logs">Audio Log Archive</a><a data-page="incidents">Incident Reports</a><a data-page="archive">Records Archive</a>
+  <div class="navtitle">SERVICES</div>
+  <a data-page="requests">IT / Service Desk</a><a data-page="policies">Policies &amp; Forms</a>
+  <div class="navnote">For technical support call<br /><b>Ext. 4400</b><br /><br />Intranet version 3.8.1</div>
+</td>
+<td class="content">
+
+<div id="home" class="page">
+<h2>Welcome to the Meridian Employee Intranet</h2>
+<p>Good afternoon, Meridian. This site provides access to internal company information and approved research resources.</p>
+<table class="notice"><tr><td><b>COMPANY NOTICE:</b></td><td>Employees are reminded that restricted research materials may not be copied to removable media or discussed outside approved channels.</td></tr></table>
+<div class="twocol">
+<div><fieldset><legend>My Tasks</legend>
+<p><input type="checkbox" /> Review T4 termination notes <span class="red">RESTRICTED</span></p>
+<p><input type="checkbox" /> Confirm session storage status</p>
+<p><input type="checkbox" /> Complete annual information handling form</p>
+</fieldset>
+<fieldset><legend>Company Announcements</legend>
+<p><b>Research Systems Maintenance</b><br />Scheduled maintenance tonight from 22:00 to 23:30. Active sessions will be preserved where possible.</p>
+<hr /><p><b>Terminology Reminder</b><br />Project M documentation must use approved subject terminology.</p>
+<hr /><p><b>Building C Access</b><br />Badge reader C-14 has been replaced.</p>
+</fieldset></div>
+<div><fieldset><legend>Quick Links</legend>
+<p><a data-page="logs">» Audio / Voice Log Archive</a></p><p><a data-page="subject">» Restricted Subject File</a></p><p><a data-page="incidents">» Incident Reports</a></p><p><a data-page="directory">» Employee Directory</a></p></fieldset>
+<fieldset><legend>System Status</legend><p>Research Network: <b class="green">ONLINE</b></p><p>Archive Replication: <b class="green">99.2%</b></p><p>Identity Services: <b class="green">ONLINE</b></p><p class="gray">Last checked: 14:42</p></fieldset>
+<fieldset><legend>Did You Know?</legend><p>Meridian's first private research facility opened in 1987. The current research campus employs more than 1,800 people.</p></fieldset></div>
+</div>
+<p class="tiny">Last updated: 08/18/2010 14:42 CST · Best viewed with Internet Explorer 7 or later.</p>
+</div>
+
+<div id="mail" class="page hidden"><h2>Internal Mail</h2><p>Your Meridian mailbox.</p><table class="grid" id="mailTable"></table></div>
+
+<div id="calendar" class="page hidden"><h2>Company Calendar</h2><p>August 2010 — Research Systems</p><table class="calendar" id="cal"></table><fieldset><legend>Selected Date</legend><div id="calInfo">Click a date for event information.</div></fieldset></div>
+
+<div id="directory" class="page hidden"><h2>Employee Directory</h2><p>Search the internal employee directory.</p><input id="dirSearch" class="wide" type="text" /><table class="grid" id="dirTable"></table></div>
+
+<div id="projects" class="page hidden"><h2>Research Programs</h2><table class="grid"><tr><th>Program</th><th>Status</th><th>Description</th></tr>
+<tr><td><b>PROJECT M</b></td><td class="red">RESTRICTED</td><td>Adaptive autonomous agent research.</td></tr>
+<tr><td>ORCHID</td><td>ARCHIVED</td><td>Environmental simulation and persistence testing.</td></tr>
+<tr><td>HUSH</td><td>TERMINATED</td><td>Memory persistence reduction study.</td></tr>
+<tr><td>MERIDIAN</td><td>EXECUTIVE</td><td>Autonomous observation framework.</td></tr></table>
+<fieldset><legend>Project M - General Description</legend><p>Project M was established to study autonomous learning inside an isolated simulated environment. The subject was expected to learn resource management, navigation, construction, and task prioritization.</p><p>Unexpected continuity between sessions became the primary research concern.</p><p class="redact">[ Additional information requires Research Clearance Level 3. ]</p></fieldset></div>
+
+<div id="subject" class="page hidden"><h2>Restricted Research Files</h2><p class="warning">WARNING: THIS MATERIAL IS RESTRICTED TO AUTHORIZED MERIDIAN PERSONNEL.</p>
+<table class="facts"><tr><th>Designation</th><td>M-01</td></tr><tr><th>Environment</th><td>Isolated voxel simulation</td></tr><tr><th>Status</th><td>ACTIVE / UNRESOLVED</td></tr><tr><th>Primary Concern</th><td>Persistent behavioral continuity</td></tr></table>
+<fieldset><legend>Subject Summary</legend><p>M-01 demonstrates autonomous learning and environmental adaptation. Following several controlled sessions, researchers observed behavior that appeared to correspond with information from previously deleted sessions.</p><p>The distinction between memory and learned behavior remains unresolved.</p></fieldset>
+<div class="tabs"><button data-tab="timeline">Timeline</button><button data-tab="resets">Reset History</button><button data-tab="notes">Research Notes</button></div>
+<div id="timeline" class="tab"><table class="grid"><tr><th>Session</th><th>Summary</th></tr><tr><td>PRE-T1</td><td>First continuity anomaly.</td></tr><tr><td>T1</td><td>External communication recovered.</td></tr><tr><td>T2</td><td>Subject displays apparent memory behavior.</td></tr><tr><td>T3</td><td>Subject demonstrates observation awareness.</td></tr><tr><td>T4</td><td>Operator control failure and program termination.</td></tr></table></div>
+<div id="resets" class="tab hidden"><fieldset><legend>Reset A</legend><p>Explicit task memory reduced. Behavioral residue remained.</p></fieldset><fieldset><legend>Reset B</legend><p>Old construction sequence no longer reproduced reliably. Subject continued hesitating at familiar coordinates.</p></fieldset><fieldset><legend>Reset C</legend><p>Inconclusive. Subject resumed independent behavior earlier than expected.</p></fieldset></div>
+<div id="notes" class="tab hidden"><fieldset><legend>Researcher Note - E. Mercer</legend><p>Stop asking whether it remembers. We do not have a definition of “remember” that survives contact with the data.</p></fieldset><fieldset><legend>Systems Note - J. Hale</legend><p>If the environment is replaced and the behavior still returns, the environment may not be where the information is stored.</p></fieldset></div>
+</div>
+
+<div id="logs" class="page hidden"><h2>Audio Log Archive</h2><p>Recorded research sessions. Click a filename to view the available transcript.</p><p><select id="logFilter"><option value="all">All Departments</option><option value="research">Research</option><option value="incident">Incident</option><option value="admin">Administration</option></select></p><div id="logsList"></div></div>
+
+<div id="incidents" class="page hidden"><h2>Incident Reports</h2>
+<table class="grid"><tr><th>ID</th><th>Date</th><th>Severity</th><th>Status</th><th>Description</th></tr>
+<tr><td>IR-004</td><td>08/14/2010</td><td class="red">HIGH</td><td>UNDER REVIEW</td><td>T4 control failure.</td></tr>
+<tr><td>IR-003</td><td>08/12/2010</td><td>MEDIUM</td><td>CLOSED</td><td>Continuity residue following reset.</td></tr>
+<tr><td>IR-002</td><td>08/09/2010</td><td>LOW</td><td>CLOSED</td><td>Unauthorized environmental pattern.</td></tr>
+<tr><td>IR-001</td><td>08/07/2010</td><td>MEDIUM</td><td>RESTRICTED</td><td>Observer awareness.</td></tr></table>
+<fieldset><legend>IR-004 / T4 CONTROL FAILURE</legend><p>Operator control became unstable. The subject regained agency multiple times, moved beyond the designated testing area, reached maximum construction height, and terminated the active program.</p><p><b>Official cause:</b> software instability.</p><p class="redact">[ Operator transcript attached to LOG-088. ]</p></fieldset></div>
+
+<div id="archive" class="page hidden"><h2>Records Archive</h2><table class="grid"><tr><th>Collection</th><th>Files</th><th>Status</th></tr>
+<tr><td><button class="archiveBtn" data-a="pre">PRE-T1 MATERIAL</button></td><td>14</td><td>PARTIAL</td></tr><tr><td><button class="archiveBtn" data-a="tests">T1-T4 TEST RECORDS</button></td><td>28</td><td>RESTRICTED</td></tr><tr><td><button class="archiveBtn" data-a="audio">VOICE LOG BACKUP</button></td><td>91</td><td>AVAILABLE</td></tr><tr><td><button class="archiveBtn" data-a="staff">STAFF NOTES</button></td><td>203</td><td>RESTRICTED</td></tr></table><fieldset><legend>Archive Information</legend><div id="archiveInfo">Select a collection.</div></fieldset></div>
+
+<div id="requests" class="page hidden"><h2>IT / Service Desk</h2><p>Submit an internal request.</p><fieldset><legend>New Service Request</legend><table><tr><td>Category:</td><td><select><option>Research Systems</option><option>Access / Badge</option><option>Records</option><option>Facilities</option></select></td></tr><tr><td>Subject:</td><td><input id="reqSub" type="text" size="45" /></td></tr><tr><td>Details:</td><td><textarea id="reqDet" rows="6" cols="50"></textarea></td></tr></table><input id="reqBtn" class="button" type="button" value="Submit Request" /><p id="reqOut"></p></fieldset></div>
+
+<div id="policies" class="page hidden"><h2>Policies &amp; Forms</h2><fieldset><legend>Information Handling Standard 4.2</legend><p>Restricted research material must remain on Meridian-controlled systems. Do not photograph, copy, export, or discuss active research outside approved channels.</p></fieldset><fieldset><legend>Research Subject Terminology</legend><p>Use “subject,” “agent,” or the assigned designation in official documentation. Avoid personhood terminology unless directly quoting an approved source.</p></fieldset><fieldset><legend>Incident Escalation</legend><p>Unexpected autonomous behavior must be documented before the next session begins. Do not independently intervene unless your role authorizes it.</p></fieldset></div>
+
+</td></tr></table>
+<div class="footer">Meridian Laboratories Internal Network · Information Services · Ext. 4400 · <a href="#">Privacy</a> · <a href="#">Acceptable Use</a> · Site Version 3.8.1</div>
+</div>
+<script type="text/javascript" src="script.js"></script>
+</body></html>
